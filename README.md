@@ -50,7 +50,7 @@ The purpose of this project is to:
 
 Below is the screenshot of the commit history:
 
-![Commit History Screenshot](screenshots/commit-history.png)
+![Commit History Screenshot](pic1.png)
 
 ---
 
@@ -58,7 +58,7 @@ Below is the screenshot of the commit history:
 
 Below is the screenshot of the pull request:
 
-![Pull Request Screenshot](screenshots/pull-request.png)
+![Pull Request Screenshot](pic2.png)
 
 ---
 
